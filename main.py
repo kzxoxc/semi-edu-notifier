@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import notify
-from scrapers import site_a, site_b, site_c, site_d, site_e, site_f, site_g, site_h, site_i, site_j, site_k
+from scrapers import site_a, site_b, site_c, site_d, site_e, site_f, site_g, site_h, site_i, site_j
 
 SEEN_PATH = Path(__file__).parent / "seen.json"
 MAX_SEEN = 500
@@ -25,7 +25,6 @@ SITES = [
     ("한국나노기술원(KANC)", site_h, "H"),
     ("SETEC 반도체장비기술교육센터(한국기술교육대)", site_i, "I"),
     ("POSTECH 환동해 글로컬 연합 아카데미", site_j, "J"),
-    ("충북대 반도체 공지(정보통신공학부)", site_k, "K"),
 ]
 
 
